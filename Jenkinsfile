@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git 'https://github.com/minkahbaraka/fitnesse-test.gitl' // Replace with your repository URL
+                git 'https://github.com/minkahbaraka/fitnesse-test.git' // Replace with your repository URL
             }
         }
 
